@@ -1,0 +1,74 @@
+body {
+            background:
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><rect width="20" height="20" fill="%23232426"/><path d="M0 10L10 0M10 20L20 10" stroke="%23303030" stroke-width="2"/><path d="M0 20L20 0" stroke="%23404040" stroke-width="2"/></svg>') repeat,
+                linear-gradient(135deg, #232526 0%, #414345 100%);
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(30,30,30,0.85);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            padding: 32px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 16px;
+            letter-spacing: 2px;
+        }
+        .record {
+            font-size: 1.3rem;
+            margin-bottom: 24px;
+            color: #ffd700;
+        }
+        iframe {
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+            margin-bottom: 16px;
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+        }
+        @media (max-width: 600px) {
+            .container {
+            padding: 16px;
+            }
+            h1 {
+            font-size: 2rem;
+            }
+            iframe {
+            height: 200px;
+            }
+        }
+        /* Centraliza o conteúdo verticalmente na tela */
+        body, html {
+            height: 100%;
+        }
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container {
+            box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+            border: 2px solid #ffd700;
+            background: linear-gradient(135deg, #232526 0%, #414345 100%);
+            padding: 40px;
+            transition: box-shadow 0.3s;
+        }
+        h1 {
+            text-shadow: 2px 2px 8px #000, 0 0 4px #ffd700;
+        }
+        .record {
+            font-size: 1.4rem;
+            margin-bottom: 28px;
+            color: #ffd700;
+            text-shadow: 1px 1px 6px #232526;
+            letter-spacing: 1px;
+        }
+        iframe {
+            border: 2px solid #ffd700;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+        }
